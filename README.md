@@ -1,0 +1,2 @@
+# tecnologias
+mostrar texto
